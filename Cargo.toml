@@ -1,0 +1,15 @@
+[package]
+name = "forge-chat"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+candle-core = { git = "https://github.com/huggingface/candle.git", package = "candle-core" }
+candle-transformers = { git = "https://github.com/huggingface/candle.git", package = "candle-transformers" }
+tokenizers = "0.19"
+
+hf-hub     = "0.3"
+clap       = { version = "4", features = ["derive"] }
+colored    = "2"
+anyhow     = "1"
+
